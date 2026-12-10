@@ -6,7 +6,7 @@ Estudiante: Luis David Vargas Cornejo.
 
 Este repositorio contiene dos programas en Python que resuelven el mismo problema: registrar y mostrar la información básica de una mascota (nombre, especie y edad).
 
-### 1. Programación Tradicional (`programacion_tradicional/tradicional.py`)
+### 1. Programación Tradicional
 Usa solo variables y funciones, sin clases ni objetos.
 - `registrar_mascota()`: pide por teclado el nombre, la especie y la edad, y valida que la edad sea un número.
 - `mostrar_mascota()`: muestra los datos registrados de forma organizada.
@@ -17,7 +17,7 @@ cd programacion_tradicional
 python tradicional.py
 ```
 
-### 2. Programación Orientada a Objetos (`programacion_poo/`)
+### 2. Programación Orientada a Objetos 
 - `mascota.py`: define la clase `Mascota` con los atributos `nombre`, `especie` y `edad`, y los métodos `mostrar_informacion()` y `hacer_sonido()`.
 - `main.py`: crea dos objetos de la clase `Mascota` y ejecuta sus métodos.
 
